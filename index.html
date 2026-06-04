@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hissa 1 - Video Redaktor Xüsusiyyətləri</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #f8f9fa;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: 600;
+            color: #7c5cdb;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge {
+            background-color: #7c5cdb;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .page-counter {
+            color: #888;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .description {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .feature-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #fafafa;
+            font-size: 16px;
+            color: #333;
+            line-height: 1.5;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: #7c5cdb;
+            background-color: #f5f3ff;
+            box-shadow: 0 2px 8px rgba(124, 92, 219, 0.1);
+        }
+
+        .comparison-section {
+            margin-top: 40px;
+        }
+
+        .comparison-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .comparison-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .comparison-box {
+            background-color: #e8e3f7;
+            border-radius: 8px;
+            min-height: 150px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .features-grid,
+            .comparison-container {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">
+                <span class="badge">i</span>
+                Hissa 1.
+            </h1>
+            <span class="page-counter">Səhifə: 1/2</span>
+        </div>
+
+        <p class="description">
+            Burada video redaktorlarının müxtəlif alətləri və imkanlarının siyahısı verilib. Onları Clipchamp onlayn tətbiçində olmasına görə çeşidləyin.
+        </p>
+
+        <div class="features-grid">
+            <div class="feature-card">Animasiyalı keçidlər</div>
+            <div class="feature-card">Qadın verilmiş nisbətdə fraqmentlərə bölünməsi</div>
+            <div class="feature-card">Səsi videodan ayrı trəkə ayırmaq imkanı</div>
+            <div class="feature-card">Videoxarxa matın elava etmək imkanı</div>
+            <div class="feature-card">Eyni zamanda bir neçə istifadəçi üçün bir layiha üzərində işləmək imkanı</div>
+            <div class="feature-card">Videoxarxın fraqmentləri arasında keçidlər toplusu</div>
+        </div>
+
+        <div class="comparison-section">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div>
+                    <p class="comparison-title">Clipchamp-da mövcuddur</p>
+                    <div class="comparison-box">
+                        <!-- Placeholder for features available in Clipchamp -->
+                    </div>
+                </div>
+                <div>
+                    <p class="comparison-title">Clipchamp-da mövcud deyil</p>
+                    <div class="comparison-box">
+                        <!-- Placeholder for features not available in Clipchamp -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
